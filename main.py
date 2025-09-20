@@ -124,9 +124,9 @@ class BLE:
 ble = BLE()  # creating ble object from ble class
 
 # WiFi
-SSID = "PUNISHER"
-PASSWORD = "qwerty007"
-SERVER_URL = "https://dweet.io:443/dweet/for/anshul" # server to see message in json format 
+SSID = "xxxxxxxxxxx"
+PASSWORD = "xxxxxxxxxxxx"
+SERVER_URL = "xxxxxxxxxxxxxxxx" # server to see message in json format like https://dweet
 
 def connect_wifi():  # function to connect to wifi 
     wlan = network.WLAN(network.STA_IF)
